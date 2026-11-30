@@ -30,7 +30,7 @@ npm.cmd run dev
 
 Open the Vite URL, sign in, and visit `home.html`.
 
-## Free AI for the hackathon
+## Free AI usage
 
 Gemini 2.5 Flash currently has free input/output token access with project-specific limits. Gemini Embedding also has a free tier if the pgvector pipeline is enabled later. Create a key at:
 
